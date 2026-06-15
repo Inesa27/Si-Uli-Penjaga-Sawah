@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Game Si Uli - Penjaga Sawah</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.12/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.12/lib/addons/p5.sound.min.js"></script>
+    
+    <link rel="stylesheet" href="styles/style.css?v=6">
+  </head>
+
+  <body>
+    <main id="game-shell" aria-label="Game Si Uli">
+      <div id="canvas-container"></div>
+
+      <section id="game-controls" aria-label="Kontrol permainan">
+        <button id="pause-button" type="button">Pause</button>
+        <button id="mute-button" type="button" aria-pressed="false">Mute</button>
+        <button id="rat-test-button" type="button" title="Tes suara tikus">Tes Tikus</button>
+        <label class="volume-control" for="volume-slider">
+          <span class="volume-label">Volume</span>
+          <input id="volume-slider" type="range" min="0" max="100" value="65" />
+          <span id="volume-value">65%</span>
+        </label>
+      </section>
+
+      <section id="touch-controls" aria-label="Kontrol arah sentuh">
+        <button class="dpad-up" type="button" data-direction="up" aria-label="Atas">UP</button>
+        <button class="dpad-left" type="button" data-direction="left" aria-label="Kiri">LEFT</button>
+        <button class="dpad-down" type="button" data-direction="down" aria-label="Bawah">DOWN</button>
+        <button class="dpad-right" type="button" data-direction="right" aria-label="Kanan">RIGHT</button>
+      </section>
+    </main>
+
+    <script src="src/core/GameObject.js?v=2"></script>
+    <script src="src/core/interfaces.js?v=2"></script>
+    <script src="src/core/GameConfig.js?v=7"></script>
+    <script src="src/core/ProgressTracker.js?v=1"></script>
+    <script src="src/core/CanvasKit.js?v=1"></script>
+    <script src="src/core/AssetManager.js?v=2"></script>
+    <script src="src/core/AudioManager.js?v=13"></script>
+
+    <script src="src/entities/snake.js?v=5"></script>
+    <script src="src/entities/food.js?v=5"></script>
+    <script src="src/entities/question.js?v=3"></script>
+
+    <script src="src/ui/Button.js?v=3"></script>
+    <script src="src/renderers/EnvironmentRenderer.js?v=1"></script>
+    <script src="src/renderers/HUDRenderer.js?v=3"></script>
+    <script src="src/renderers/MenuRenderer.js?v=1"></script>
+    <script src="src/renderers/StoryRenderer.js?v=2"></script>
+    <script src="src/renderers/QuizRenderer.js?v=1"></script>
+    <script src="src/renderers/ResultRenderer.js?v=2"></script>
+
+    <script src="src/data/storyData.js?v=2"></script>
+    <script src="src/app/ui.js?v=8"></script>
+    <script src="src/app/controller.js?v=9"></script>
+    <script src="src/app/game.js?v=17"></script>
+    <script src="src/app/sketch.js?v=10"></script>
+
+  </body>
+</html>
